@@ -1,0 +1,144 @@
+# File Structure
+sahibabc@MacBookAir parking % tree -L 2
+.
+├── analysis_options.yaml
+├── android
+│   ├── app
+│   ├── build.gradle.kts
+│   ├── gradle
+│   ├── gradle.properties
+│   ├── gradlew
+│   ├── gradlew.bat
+│   ├── local.properties
+│   ├── parking_android.iml
+│   └── settings.gradle.kts
+├── assets
+│   ├── icon
+│   ├── image
+│   ├── json
+│   └── logo
+├── build
+│   ├── 46e06cec268b30eb6f35ffca287e7948
+│   ├── app
+│   ├── cloud_firestore
+│   ├── d2976540244dba7be000c4f9690bfe66.cache.dill.track.dill
+│   ├── firebase_auth
+│   ├── firebase_core
+│   ├── firebase_messaging
+│   ├── flutter_assets
+│   ├── native_assets
+│   └── reports
+├── firebase.json
+├── ios
+│   ├── Flutter
+│   ├── Runner
+│   ├── Runner.xcodeproj
+│   ├── Runner.xcworkspace
+│   └── RunnerTests
+├── lib
+│   ├── app
+│   ├── firebase_options.dart
+│   └── main.dart
+├── linux
+│   ├── CMakeLists.txt
+│   ├── flutter
+│   └── runner
+├── macos
+│   ├── Flutter
+│   ├── Runner
+│   ├── Runner.xcodeproj
+│   ├── Runner.xcworkspace
+│   └── RunnerTests
+├── parking.iml
+├── pubspec.lock
+├── pubspec.yaml
+├── README.md
+├── screenshot
+│   ├── account.jpg
+│   ├── booking.jpg
+│   ├── history.jpg
+│   ├── home.jpg
+│   ├── map.jpg
+│   ├── mockup.png
+│   ├── parking.jpg
+│   ├── qr.jpg
+│   ├── rating.jpg
+│   ├── slot.jpg
+│   └── wallet.jpg
+├── web
+│   ├── favicon.png
+│   ├── icons
+│   ├── index.html
+│   └── manifest.json
+└── windows
+    ├── CMakeLists.txt
+    ├── flutter
+    └── runner
+
+42 directories, 32 files
+1. Must-Know Facts About This Project
+General Overview:
+Project Name: parking
+Description: A Flutter-based application, as indicated in the pubspec.yaml and README.md.
+Platforms Supported: Android, iOS, Linux, macOS, and Windows.
+Primary Framework: Flutter (Dart language).
+Firebase Integration: The project uses Firebase services such as Firestore, Messaging, and Storage.
+Key Features:
+Routing: The app uses the GetX package for state management and navigation. Routes are defined in app_pages.dart.
+Themes: Android-specific themes are defined in styles.xml for light and dark modes.
+Splash Screen: Configured in LaunchTheme in Android and LaunchScreen.storyboard for iOS.
+Firebase Configuration: Firebase is integrated with platform-specific configurations in google-services.json (Android) and firebase.json.
+Codebase Structure:
+Flutter Code: Located in the lib directory.
+Platform-Specific Code:
+Android: android
+iOS: ios
+Linux: linux
+macOS: macos
+Windows: windows
+Build Configurations:
+Android: build.gradle.kts and settings.gradle.kts.
+iOS/macOS: .xcscheme files.
+Linux: CMakeLists.txt.
+Dependencies:
+Flutter Packages:
+get: For state management and routing.
+firebase_auth, firebase_core, cloud_firestore, firebase_messaging, firebase_storage: For Firebase services.
+image_picker, file_picker: For file handling.
+Dev Dependencies:
+flutter_test: For testing.
+flutter_lints: For linting.
+Key Files:
+pubspec.yaml: Manages dependencies and assets.
+analysis_options.yaml: Configures linting rules.
+firebase.json: Firebase project configuration.
+google-services.json: Android Firebase configuration.
+2. How to Start the Project
+Prerequisites:
+Install Flutter: Ensure Flutter SDK is installed. Follow the Flutter installation guide.
+Install Dart: Dart SDK is included with Flutter.
+Install Platform-Specific Tools:
+Android: Android Studio, Android SDK, and an emulator or physical device.
+iOS: Xcode and a physical device or simulator (macOS required).
+Linux/macOS/Windows: Ensure platform-specific dependencies are installed (e.g., GTK for Linux).
+Steps to Start:
+Clone the Repository:
+git clone <repository-url>
+cd parking
+
+Install Dependencies: flutter pub get
+
+Set Up Firebase:
+
+Ensure google-services.json (Android) and firebase.json are correctly configured.
+For iOS, ensure Firebase is set up in Xcode.
+Run the App:
+
+    For Android: flutter run -d android
+    For iOS: flutter run -d ios
+    For Linux: flutter run -d linux
+    For macOS: flutter run -d macos
+    For Windows: flutter run -d windows
+Testing: Run tests using: flutter test
+Linting: Analyze the codebase for issues: flutter analyze
+
